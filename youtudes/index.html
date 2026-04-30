@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+
+        .box{
+            background-color: #f0f0f0;
+            padding: 20px;
+            border-radius: 10px;
+            height: 300px;
+            width: 500px;
+            margin: 24px auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        input[type="text"] {
+            padding: 10px;
+            width: 400px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+           padding: 10px;
+    width: 250px;
+    justify-content: center;
+    justify-self: center;
+    text-align: center;
+    display: flex;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+
+.x{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    </style>
+</head>
+<body>
+    
+<div  class="x"  
+<img src="" alt="">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in/WetLI+f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX+NtzX+CIQlfVbgS0lcP4jAVNt/UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB+Ucg/xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9+kmj3juBeDw2BkSxBCyBO+9s03HRLVCoAAAAAElFTkSuQmCC" alt="">
+<h1>YouTube Search</h1>
+</div>
+
+
+<!--  THis link api to search box     https://www.youtube.com/results -->
+
+    <div  class="box"  style="display: flex; justify-content: center; align-items: center; ">
+
+        <form action="https://www.youtube.com/watch" method="post">
+           <input
+            type="text" 
+           placeholder="Search YouTube......."
+           name="search_query"
+            required  /> <br>
+            <br>
+            <br>
+           <button type="submit">search</button>
+        </form>
+    </div>
+
+</body>
+</html>
